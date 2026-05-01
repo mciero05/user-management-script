@@ -1,0 +1,1 @@
+[{'username': 'alice', 'role': 'admin', 'active': 'yes', 'permissions': ['read', 'write', 'delete']}, {'username': 'bob', 'role': 'user', 'active': 'yes', 'permissions': ['read', 'write']}, {'username': 'charlie', 'role': 'guest', 'active': 'no', 'permissions': []}]

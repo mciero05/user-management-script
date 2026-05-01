@@ -1,0 +1,5 @@
+
+username,role,active
+alice,admin,yes
+bob,user,yes
+charlie,guest,no
